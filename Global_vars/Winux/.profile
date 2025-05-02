@@ -27,9 +27,11 @@ if [ -z "$SSH_AUTH_SOCK" ]; then
         eval `cat $HOME/.ssh/ssh-agent` > /dev/null
 fi
 
+# https://developer.hashicorp.com/vagrant/docs/other/wsl
 export VAGRANT_WSL_ENABLE_WINDOWS_ACCESS=1
 export PATH="$PATH:/mnt/c/Program Files/Oracle/VirtualBox"
 export PATH="$PATH:/mnt/c/Windows/System32/cmd.exe"
+
 export VAGRANT_DIR="$HOME/vagransible"
 export ANSIBLE_DIR="$VAGRANT_DIR/.ansible"
 export ANSIBLE_PLAYBOOKS="$ANSIBLE_DIR/playbooks"
